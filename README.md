@@ -2,7 +2,7 @@
 
 inspired off nend.io 2.5D life-sim survival game with pixel art, made with Godot and played in the browser.
 
-**[Play it here](https://gamesappy.github.io/LifeLoopCity/)**
+**[Play it here](https://gamesap.itch.io/lifeloop-city)**
 
 ## The game
 Start at age 0 in a busy city. Work for money, keep yourself alive, and buy property that pays you.
