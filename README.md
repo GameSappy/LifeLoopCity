@@ -1,6 +1,6 @@
 # Lifeloop City
 
-An original 2D life-sim survival game with pixel art, made with Godot and played in the browser.
+inspired off nend.io 2.5D life-sim survival game with pixel art, made with Godot and played in the browser.
 
 **[Play it here](https://gamesappy.github.io/LifeLoopCity/)**
 
